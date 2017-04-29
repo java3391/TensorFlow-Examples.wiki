@@ -21,7 +21,7 @@ Welcome to the TensorFlow-Examples wiki!
    * gpu : 3 m 23 s
  - 3_NeuralNetworks/multilayer_perceptron.py
    * cpu only : 1 m 6 s
-   * gpu : 1 m 9 s
+   * gpu : 0 m 24 s
  - 3_NeuralNetworks/recurrent_network.py
    * cpu only : 1 m 10 s
    * gpu : 0 m 54 s
