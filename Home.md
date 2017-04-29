@@ -17,7 +17,7 @@ Welcome to the TensorFlow-Examples wiki!
    * **cpu only : 14 m 17 s**
    * **gpu : 0 m 16 s**
  - 3_NeuralNetworks/dynamic_rnn.py 
-   * cpu only : 6 m 10 s, 6 m 14 s
+   * cpu only : 6 m 10 s
    * gpu : 3 m 23 s
  - 3_NeuralNetworks/multilayer_perceptron.py
    * cpu only : 1 m 6 s
