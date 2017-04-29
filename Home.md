@@ -2,7 +2,7 @@ Welcome to the TensorFlow-Examples wiki!
 ## tensorflow vs tensorflow-gpu
  - Windows 10 
  - CPU : i3-3225
- - GPU : emtek gtx 1080 super jet 
+ - GPU : emtek gtx 1080 jet stream
  - python : Anaconda3-4.2.0-Windows-x86_64
  - https://www.tensorflow.org/install/install_windows
 
