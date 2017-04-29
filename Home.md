@@ -23,6 +23,6 @@ Welcome to the TensorFlow-Examples wiki!
    * cpu only : 0 m 58 s
    * gpu : 0 m 24 s
  - 3_NeuralNetworks/recurrent_network.py
-   * cpu only : 1 m 10 s
+   * cpu only : 1 m 0 s
    * gpu : 0 m 20 s
    
